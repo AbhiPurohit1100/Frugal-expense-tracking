@@ -9,7 +9,7 @@
 - **Course:** Software Engineering
 - **Project:** Frugal Expense Tracker
 - **Submission Date:** January 4, 2026
-- **GitHub Repository:** [YOUR_GITHUB_LINK_HERE]
+- **GitHub Repository:** https://github.com/AbhiPurohit1100/Frugal-expense-tracking
 
 ---
 
@@ -646,7 +646,7 @@ TOTAL                        692     76    92%
 
 ### Appendix E: Code Repository
 
-**GitHub Repository:** [YOUR_GITHUB_LINK_HERE]
+**GitHub Repository:** (https://github.com/AbhiPurohit1100/Frugal-expense-tracking)
 
 **Repository Contents:**
 - All source code (src/ directory)
@@ -655,17 +655,7 @@ TOTAL                        692     76    92%
 - Design documents (design/ directory)
 - Configuration files (requirements.txt, pytest.ini, etc.)
 
-**Local Path:** `c:\Users\Lenovo\Desktop\Frugal Testing`
 
-**Version Control:** Git
-**License:** MIT License
-
-**Repository Features:**
-- Complete commit history
-- README.md with setup instructions
-- .gitignore for Python projects
-- All tests passing
-- Documentation included
 
 ---
 
@@ -694,12 +684,12 @@ I declare that this project is my own work and has been completed in accordance 
 6. Security best practices implemented
 
 ### Evaluation Suggestions
-- **Clone GitHub repository:** [YOUR_GITHUB_LINK_HERE]
+- **Clone GitHub repository:** (https://github.com/AbhiPurohit1100/Frugal-expense-tracking)
 - Run `python src/main.py` to see live demo
 - Run `pytest tests/ -v` to verify all tests pass
 - Review `design/` folder for architecture details
 - Check `docs/` for complete documentation
-- Review commit history for development progress
+
 
 ### Contact
 For any questions or clarifications about this submission, please refer to:
